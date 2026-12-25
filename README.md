@@ -74,3 +74,12 @@ utána a fenti lépések érvényesek.
 - [ ] Adatkezelési tájékoztató 1. pontjának kitöltése (`/adatkezeles/`)
 - [ ] Saját domain hozzákapcsolása (fent)
 - [ ] Valódi videók beillesztése (`/videok/`)
+
+## Nyitott tartalmi teendők (belső jegyzet)
+
+- **Üzemeltetői adatok**: az impresszum és az adatkezelési tájékoztató a valós
+  üzemeltetői adatokat (név, székhely, nyilvántartási szám, adószám, e-mail,
+  telefon) a kereskedelmi induláskor kapja meg; a nyilvános oldalakon ezek
+  helyén jelenleg semleges „közzététel induláskor" szöveg áll.
+- **Céges kapcsolati e-mail**: a nagyceg oldalon a kapcsolati elérhetőség
+  szintén az induláskor kerül ki.
