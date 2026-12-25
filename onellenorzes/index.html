@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biztonsági önellenőrzés — KiberPróba</title>
+<meta name="description" content="2 perces kiberbiztonsági önellenőrző teszt pontozással és személyre szabott tanácsokkal. A válaszok az eszközödön maradnak.">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="/">Kiber<span>Próba</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-label="Menü">☰ Menü</button>
+    <nav class="main" aria-label="Fő navigáció">
+      <ul>
+        <li><a href="/maganember/">Magánember</a></li>
+        <li><a href="/vallalkozas/">Vállalkozás</a></li>
+        <li><a href="/nagyceg/">Nagy cég</a></li>
+        <li><a href="/onellenorzes/">Önellenőrzés</a></li>
+        <li><a href="/atveres-galeria/">Átverés-galéria</a></li>
+        <li><a href="/ellenorzolistak/">Ellenőrzőlisták</a></li>
+        <li><a href="/tippek/">Heti tipp</a></li>
+        <li><a href="/videok/">Videók</a></li>
+        <li><a href="/demo/">Demó</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+<article class="page">
+
+<h1>Biztonsági önellenőrzés — 2 perc</h1>
+<p class="lead">8 kérdés a mindennapi szokásaidról. A végén pontszámot és személyre szabott tanácsokat kapsz: pontosan azokra a pontokra, ahol a legsebezhetőbb vagy. A válaszaidat senki nem látja — a teszt a saját eszközödön fut, semmi nem kerül elküldésre vagy eltárolásra.</p>
+
+<form id="quiz-form" onsubmit="return false"></form>
+
+<p class="no-print"><button class="btn teal" id="quiz-submit" type="button">Kiértékelés</button></p>
+
+<div id="quiz-result" class="callout good" style="display:none">
+  <h2 id="quiz-score" style="margin-top:0"></h2>
+  <div class="scorebar"><div id="quiz-bar"></div></div>
+  <p id="quiz-summary"></p>
+  <h3>Személyre szabott tanácsaid</h3>
+  <ul id="quiz-tips"></ul>
+  <p><strong>Folytatás:</strong> pipáld végig az <a href="/ellenorzolistak/">ellenőrzőlistákat</a>, nézd meg az <a href="/atveres-galeria/">átverés-galériát</a>, és gyakorolj a <a href="/demo/">KiberPróba demóban</a>.</p>
+</div>
+
+</article>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Tanulj</h4>
+        <ul>
+          <li><a href="/maganember/">Magánembereknek</a></li>
+          <li><a href="/vallalkozas/">Vállalkozásoknak</a></li>
+          <li><a href="/nagyceg/">Nagyobb cégeknek</a></li>
+          <li><a href="/onellenorzes/">Önellenőrző teszt</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Eszközök</h4>
+        <ul>
+          <li><a href="/atveres-galeria/">Átverés-galéria</a></li>
+          <li><a href="/ellenorzolistak/">Ellenőrzőlisták</a></li>
+          <li><a href="/tippek/">Heti biztonsági tipp</a></li>
+          <li><a href="/videok/">Videók</a></li>
+          <li><a href="/demo/">KiberPróba demó</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Jogi információk</h4>
+        <ul>
+          <li><a href="/impresszum/">Impresszum</a></li>
+          <li><a href="/adatkezeles/">Adatkezelési tájékoztató</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Adatvédelem röviden</h4>
+        <ul>
+          <li>Ez az oldal nem használ sütiket.</li>
+          <li>Nincs követőkód, nincs statisztikai mérés.</li>
+          <li>A videók csak kattintásra töltődnek be.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">© 2026 KiberPróba. Az oldalon szereplő átverési példák kitaláltak, oktatási célokat szolgálnak. A tartalom tájékoztató jellegű, nem helyettesíti a szakértői tanácsadást.</p>
+  </div>
+</footer>
+
+<script src="/assets/main.js"></script>
+<script src="/assets/teszt.js"></script>
+</body>
+</html>
