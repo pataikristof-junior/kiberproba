@@ -19,7 +19,7 @@
       ]
     },
     {
-      q: "Kapsz egy SMS-t: „Csomagja kézbesítése sikertelen, fizessen 390 Ft díjat" egy linkkel. Mit teszel?",
+      q: "Kapsz egy SMS-t: „Csomagja kézbesítése sikertelen, fizessen 390 Ft díjat“ egy linkkel. Mit teszel?",
       options: [
         { t: "Rákattintok és kifizetem, kis összeg", s: 0, tip: "Ez a leggyakoribb csaló SMS. A futárok nem kérnek kártyaadatot SMS-linken. A csomagot mindig a futárcég saját alkalmazásában vagy weboldalán ellenőrizd — ne a kapott linken." },
         { t: "Megnézem, ki a feladó, és ha gyanús, törlöm", s: 1, tip: "Jó az óvatosság — de a feladó neve hamisítható. A biztos módszer: sose a linkről indulj, hanem magad nyisd meg a szolgáltató hivatalos oldalát." },
@@ -43,9 +43,9 @@
       ]
     },
     {
-      q: "Egy ismerősöd üzenetben azt írja: „küldd el gyorsan a kódot, amit SMS-ben kapsz, bajban vagyok". Mit teszel?",
+      q: "Egy ismerősöd üzenetben azt írja: „küldd el gyorsan a kódot, amit SMS-ben kapsz, bajban vagyok“. Mit teszel?",
       options: [
-        { t: "Elküldöm, segíteni kell", s: 0, tip: "Soha ne küldj el belépési kódot senkinek — ez a fióklopás klasszikus trükkje, és az „ismerős" fiókját valószínűleg már feltörték. Hívd fel az ismerősödet a megszokott számán." },
+        { t: "Elküldöm, segíteni kell", s: 0, tip: "Soha ne küldj el belépési kódot senkinek — ez a fióklopás klasszikus trükkje, és az „ismerős“ fiókját valószínűleg már feltörték. Hívd fel az ismerősödet a megszokott számán." },
         { t: "Visszakérdezek üzenetben, hogy tényleg ő az-e", s: 1, tip: "Az óvatosság jó, de ugyanabban az üzenetben a csaló is válaszolhat. Mindig másik csatornán — telefonhívással — ellenőrizz." },
         { t: "Felhívom telefonon, és kódot semmiképp nem küldök", s: 2 }
       ]
@@ -59,10 +59,10 @@
       ]
     },
     {
-      q: "A bankod nevében hívnak: „gyanús tranzakció miatt utald át a pénzed egy biztonságos számlára". Mit teszel?",
+      q: "A bankod nevében hívnak: „gyanús tranzakció miatt utald át a pénzed egy biztonságos számlára“. Mit teszel?",
       options: [
         { t: "Együttműködöm, a bank biztos jobban tudja", s: 0, tip: "A bank sosem kér ilyet — ez minden esetben csalás. Tedd le, és hívd vissza a bankot a bankkártyád hátoldalán szereplő számon." },
-        { t: "Kérek egy visszahívható számot és ellenőrzöm", s: 1, tip: "A csaló is adhat „hivatalosnak tűnő" számot. Csak a kártya hátoldalán vagy a bank hivatalos oldalán lévő szám az irányadó." },
+        { t: "Kérek egy visszahívható számot és ellenőrzöm", s: 1, tip: "A csaló is adhat „hivatalosnak tűnő“ számot. Csak a kártya hátoldalán vagy a bank hivatalos oldalán lévő szám az irányadó." },
         { t: "Leteszem, és a kártyám hátoldalán lévő számon hívom a bankot", s: 2 }
       ]
     }
