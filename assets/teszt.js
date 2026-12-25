@@ -62,7 +62,7 @@
       q: "A bankod nevében hívnak: „gyanús tranzakció miatt utald át a pénzed egy biztonságos számlára“. Mit teszel?",
       options: [
         { t: "Együttműködöm, a bank biztos jobban tudja", s: 0, tip: "Pénzt „biztonságos számlára“ a bank sosem kér átutalni — az ilyen kérés minden esetben csalás. Tedd le, és hívd vissza a bankot a bankkártyád hátoldalán szereplő számon." },
-        { t: "Kérek egy visszahívható számot és ellenőrzöm", s: 0, tip: "A hívó által adott szám semmit nem bizonyít — a csaló a saját számát adja meg, és azon „megerősíti“ magát. Tedd le, és a helyes számot önállóan keresd meg: a bankkártyád hátoldalán vagy a bank hivatalos oldalán." },
+        { t: "Kérek egy visszahívható számot és ellenőrzöm", s: 0, crit: true, tip: "A hívó által adott szám semmit nem bizonyít — a csaló a saját számát adja meg, és azon „megerősíti“ magát. Tedd le, és a helyes számot önállóan keresd meg: a bankkártyád hátoldalán vagy a bank hivatalos oldalán." },
         { t: "Leteszem, és a kártyám hátoldalán lévő számon hívom a bankot", s: 2 }
       ]
     }
@@ -92,12 +92,13 @@
   });
 
   document.getElementById("quiz-submit").addEventListener("click", function () {
-    var total = 0, max = QUESTIONS.length * 2, tips = [], missing = [];
+    var total = 0, max = QUESTIONS.length * 2, tips = [], missing = [], crits = [];
     QUESTIONS.forEach(function (item, qi) {
       var sel = form.querySelector('input[name="q' + qi + '"]:checked');
       if (!sel) { missing.push(qi + 1); return; }
       var opt = item.options[parseInt(sel.value, 10)];
       total += opt.s;
+      if (opt.crit) crits.push(qi + 1);
       if (opt.tip) tips.push({ q: qi + 1, tip: opt.tip });
     });
     if (missing.length) {
@@ -118,6 +119,21 @@
     } else {
       level = "Kiemelt kockázat";
       summary = "Több olyan szokásod is van, amelyet a csalók rendszeresen kihasználnak. Ne aggódj: az alábbi lépések sorrendben, egy délután alatt sokat javítanak a helyzeten.";
+    }
+    var warn = document.getElementById("quiz-crit");
+    if (!warn) {
+      warn = document.createElement("div");
+      warn.id = "quiz-crit";
+      warn.className = "callout";
+      warn.style.borderColor = "#b3261e";
+      warn.style.background = "#fdf3f2";
+      result.insertBefore(warn, document.getElementById("quiz-summary"));
+    }
+    if (crits.length) {
+      warn.style.display = "block";
+      warn.innerHTML = "<p><strong>⚠ Kritikus figyelmeztetés:</strong> a banki hívásos kérdésben a hívó által megadott szám visszahívását választottad. Ez az egy szokás önmagában súlyos kockázat: a csaló a saját számát adja meg, és azon „megerősíti“ magát. A bank számát mindig önállóan keresd meg — a kártyád hátoldalán vagy a bank hivatalos oldalán. A pontszámod ettől függetlenül is lehet magas, de ez a hiba a valóságban egyetlen hívással is kárt okozhat.</p>";
+    } else {
+      warn.style.display = "none";
     }
     result.style.display = "block";
     document.getElementById("quiz-score").textContent =
