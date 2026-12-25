@@ -13,7 +13,7 @@
     {
       q: "Be van kapcsolva a kétlépcsős azonosítás (2FA) az e-mail és a közösségi fiókjaidban?",
       options: [
-        { t: "Nem, vagy nem tudom, mi az", s: 0, tip: "A kétlépcsős azonosítás a legerősebb egyszerű védelem: lopott jelszóval sem tudnak belépni. Kapcsold be először az e-mail fiókodban — azzal lehet a többi jelszót is visszaállítani." },
+        { t: "Nem, vagy nem tudom, mi az", s: 0, tip: "A kétlépcsős azonosítás további védelmet nyújt a fióklopások ellen: a lopott jelszó önmagában nehezebben használható — bár bizonyos második faktorok és a már aktív munkamenetek is támadhatók. Kapcsold be először az e-mail fiókodban — azzal lehet a többi jelszót is visszaállítani. Ha elérhető, válassz adathalászatnak ellenálló azonosítást, például passkey-t vagy biztonsági kulcsot." },
         { t: "Néhány fiókban igen", s: 1, tip: "Terjeszd ki a banki, közösségi és munkahelyi fiókokra is — jellemzően 2 perc fiókonként." },
         { t: "Igen, minden fontos fiókban", s: 2 }
       ]
@@ -55,14 +55,14 @@
       options: [
         { t: "Automatikusan, és intézem rajta a banki ügyeimet is", s: 0, tip: "Nyilvános wifin ne bankolj és ne lépj be fontos fiókokba — a mobilneted biztonságosabb. Érzékeny ügyeket halassz otthoni hálózatra." },
         { t: "Használom, de banki dolgot nem intézek rajta", s: 1 },
-        { t: "Inkább mobilnetet használok, vagy VPN-nel csatlakozom", s: 2 }
+        { t: "Inkább mobilnetet használok, vagy VPN-nel csatlakozom", s: 2, tip: "A mobilnet a legegyszerűbb biztonságos választás. Ha VPN-t használsz: a VPN a kapcsolatodat védi, de egy hamis oldalt nem tesz megbízhatóvá — a webcímet ott is ellenőrizd." }
       ]
     },
     {
       q: "A bankod nevében hívnak: „gyanús tranzakció miatt utald át a pénzed egy biztonságos számlára“. Mit teszel?",
       options: [
-        { t: "Együttműködöm, a bank biztos jobban tudja", s: 0, tip: "A bank sosem kér ilyet — ez minden esetben csalás. Tedd le, és hívd vissza a bankot a bankkártyád hátoldalán szereplő számon." },
-        { t: "Kérek egy visszahívható számot és ellenőrzöm", s: 1, tip: "A csaló is adhat „hivatalosnak tűnő“ számot. Csak a kártya hátoldalán vagy a bank hivatalos oldalán lévő szám az irányadó." },
+        { t: "Együttműködöm, a bank biztos jobban tudja", s: 0, tip: "Pénzt „biztonságos számlára“ a bank sosem kér átutalni — az ilyen kérés minden esetben csalás. Tedd le, és hívd vissza a bankot a bankkártyád hátoldalán szereplő számon." },
+        { t: "Kérek egy visszahívható számot és ellenőrzöm", s: 0, tip: "A hívó által adott szám semmit nem bizonyít — a csaló a saját számát adja meg, és azon „megerősíti“ magát. Tedd le, és a helyes számot önállóan keresd meg: a bankkártyád hátoldalán vagy a bank hivatalos oldalán." },
         { t: "Leteszem, és a kártyám hátoldalán lévő számon hívom a bankot", s: 2 }
       ]
     }
@@ -108,7 +108,7 @@
     var level, summary;
     if (pct >= 85) {
       level = "Erős védelem";
-      summary = "A szokásaid a legtöbb támadást kivédik. A finomhangoláshoz nézd át az alábbi megjegyzéseket, és tartsd meg a jó gyakorlatokat.";
+      summary = "A válaszaid alapján jó biztonsági szokásokat alkalmazol; ez az önellenőrzés nem teljes körű kockázatfelmérés. A finomhangoláshoz nézd át az alábbi megjegyzéseket, és tartsd meg a jó gyakorlatokat.";
     } else if (pct >= 55) {
       level = "Jó alapok, vannak rések";
       summary = "Sok mindent jól csinálsz, de van néhány pont, ahol egyetlen rossz kattintás is elég lehet. Az alábbi tanácsok a leggyengébb pontjaidra vonatkoznak.";
@@ -117,7 +117,7 @@
       summary = "Több alapvető védelem hiányzik — de jó hír, hogy a legfontosabbak percek alatt beállíthatók. Kezdd az alábbi lista elejéről.";
     } else {
       level = "Kiemelt kockázat";
-      summary = "Jelenleg egy átlagos átverés is nagy eséllyel célba ér nálad. Ne aggódj: az alábbi lépések sorrendben, egy délután alatt drasztikusan javítanak a helyzeten.";
+      summary = "Több olyan szokásod is van, amelyet a csalók rendszeresen kihasználnak. Ne aggódj: az alábbi lépések sorrendben, egy délután alatt sokat javítanak a helyzeten.";
     }
     result.style.display = "block";
     document.getElementById("quiz-score").textContent =

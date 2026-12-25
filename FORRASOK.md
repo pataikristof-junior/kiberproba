@@ -55,3 +55,10 @@ nélkül). Élesítéskor csak az üzemeltető saját csatornájára feltöltöt
 videók ágyazhatók be; más csatornájának videóját csak az adott platform
 beágyazási funkcióján keresztül, a platform feltételei szerint szabad
 beágyazni.
+
+## Szakmai háttérforrások (2026-12-25-i pontosításhoz)
+
+- MNB — Hamis ügyfél vagy beszállító: https://mnb.hu/fogyasztovedelem/digitalis-biztonsag/az-adathalasz-csalasok-legjellemzobb-tipusai/hamis-ugyfel-vagy-beszallito (a demó témája; az oldal csak hivatkozik rá, szöveget nem vesz át)
+- MNB — Vishing, hamis banki hívások: https://www.mnb.hu/fogyasztovedelem/digitalis-biztonsag/az-adathalasz-csalasok-legjellemzobb-tipusai/vishing-hamis-banki-hivasok (a banki hívásos állítások árnyalásához)
+- CISA — Implementing Phishing-Resistant MFA (fact sheet, PDF): https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf (a kétlépcsős azonosítás pontosított szövegeihez)
+- CISA — Ransomware Guide: https://www.cisa.gov/stopransomware/ransomware-guide (a biztonsági mentésről szóló pontosított szöveghez)
